@@ -1,0 +1,44 @@
+# --- Core Laravel & PHP ---
+/vendor/
+.env
+.env.backup
+.env.production
+composer.lock
+/storage/*.key
+/public/storage
+/public/hot
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*.log
+
+# --- Frontend & Mapping (Node.js/JavaScript) ---
+/node_modules/
+/public/js/*.js
+/public/css/*.css
+/mix-manifest.json
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Database & GIS Data ---
+*.sql
+*.sqlite
+/database/*.sqlite
+# If you are using local GeoJSON or large mapping files for Leaflet:
+/public/data/large_maps/
+
+# --- Design & Documentation Tools ---
+# (Useful if you store project proposals or UI designs in the same folder)
+*.psd
+*.ai
+*.pptx
+*.gan
+.project
+.settings/
+
+# --- Operating System Junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
